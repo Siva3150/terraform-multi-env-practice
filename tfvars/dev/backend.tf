@@ -1,4 +1,3 @@
-    
 bucket = "86s-siva-remote-state-dev"
 key    = "tfvars-multi-env-demo"
 region = "us-east-1"
